@@ -1,0 +1,40 @@
+实验,组别,轮次,可见工具数,模型请求的工具,输入Token,输出Token
+24,无Skill,1,8,read_plan + maps_text_search + maps_text_search + maps_text_search,1234,451
+24,无Skill,2,8,maps_search_detail + maps_search_detail + maps_search_detail,5130,142
+24,无Skill,3,8,maps_direction_walking,5885,132
+24,无Skill,4,8,maps_direction_walking,6467,94
+24,无Skill,5,8,save_plan,6728,1238
+24,无Skill,6,8,read_plan,8033,46
+24,无Skill,7,8,最终回答,8853,456
+24,有Skill,1,9,load_skill + read_plan,1332,180
+24,有Skill,2,9,maps_text_search + maps_text_search + maps_text_search,1852,245
+24,有Skill,3,9,maps_search_detail + maps_search_detail + maps_search_detail,5514,129
+24,有Skill,4,9,maps_direction_walking + maps_direction_walking,6256,174
+24,有Skill,5,9,read_plan,7043,372
+24,有Skill,6,9,save_plan,7447,961
+24,有Skill,7,9,read_plan,8474,46
+24,有Skill,8,9,最终回答,9344,596
+25,全量,1,9,load_skill,1332,139
+25,全量,2,9,read_plan + maps_text_search,1783,236
+25,全量,3,9,maps_search_detail,2355,76
+25,全量,4,9,maps_text_search,2619,79
+25,全量,5,9,maps_search_detail,4582,60
+25,全量,6,9,maps_text_search,4863,79
+25,全量,7,9,maps_search_detail,6175,47
+25,全量,8,9,maps_direction_walking,6434,101
+25,全量,9,9,maps_direction_walking,6985,102
+25,全量,10,9,save_plan,7254,1804
+25,全量,11,9,read_plan,9121,46
+25,全量,12,9,最终回答,10177,692
+25,按需,1,1,discover_tools,660,73
+25,按需,2,1,discover_tools,1028,173
+25,按需,3,7,load_skill,2393,40
+25,按需,4,7,read_plan,2745,56
+25,按需,5,7,maps_text_search + maps_text_search + maps_text_search,2833,230
+25,按需,6,7,maps_search_detail + maps_search_detail + maps_search_detail,6480,152
+25,按需,7,7,maps_direction_walking,7245,98
+25,按需,8,7,maps_direction_walking,7793,73
+25,按需,9,7,read_plan,8033,961
+25,按需,10,7,save_plan,9026,1145
+25,按需,11,7,read_plan,10240,46
+25,按需,12,7,最终回答,11362,585
