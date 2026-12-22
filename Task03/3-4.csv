@@ -1,0 +1,17 @@
+layout,condition,position,marker,answer_exact,prompt_tokens,prompt_cache_hit_tokens,completion_tokens
+early,repeat,0,VERSION-A,True,1327,0,8
+early,repeat,1,VERSION-A,True,1327,1152,8
+early,repeat,2,VERSION-A,True,1327,1152,8
+early,repeat,3,VERSION-A,True,1327,1152,8
+late,repeat,0,VERSION-A,True,1326,0,8
+late,repeat,1,VERSION-A,True,1326,1152,8
+late,repeat,2,VERSION-A,True,1326,1152,8
+late,repeat,3,VERSION-A,True,1326,1152,8
+early,change,0,VERSION-A,True,1327,0,8
+early,change,1,VERSION-B,True,1327,0,8
+early,change,2,VERSION-C,True,1327,0,8
+early,change,3,VERSION-D,True,1327,0,8
+late,change,0,VERSION-A,True,1326,0,8
+late,change,1,VERSION-B,True,1326,1152,8
+late,change,2,VERSION-C,True,1326,1152,8
+late,change,3,VERSION-D,True,1326,1152,8
