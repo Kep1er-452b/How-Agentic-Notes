@@ -19,7 +19,7 @@ Datawhale 第 87 期组队学习 · 从零开始设计智能体
 | 01 | 认识智能体 | [已完成实验与复盘](Task01/README.md) |
 | 02 | 工具与执行 | [五项实验、逐轮数据与复盘](Task02/README.md) |
 | 03 | 理解上下文 | [四项实验、截图与八道思考题](Task03/README.md) |
-| 04 | 知识与记忆 | 待学习 |
+| 04 | 知识与记忆 | [三项实验、截图与六道思考题](Task04/README.md) |
 | 05 | 下篇专题实战 | 待选题 |
 
 本仓库记录个人实验与讨论，AI 助手参与环境配置、运行排错和笔记整理。课程及示例代码来自 Datawhale [在线教程](https://datawhalechina.github.io/how-agentic/zh/) 和 [How-Agentic 开源仓库](https://github.com/datawhalechina/how-agentic)。
