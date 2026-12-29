@@ -1,0 +1,11 @@
+effective_at,known_at,minutes,status,event_ids
+2026-06-12,2026-06-12,10,known,initial
+2026-06-12,2026-06-18,10,known,initial
+2026-06-12,2026-06-19,12,known,late
+2026-06-12,2026-06-20,12,known,late
+2026-06-17,2026-06-17,10,known,initial
+2026-06-18,2026-06-18,25,known,new
+2026-06-20,2026-06-20,25,known,new
+2026-06-24,2026-06-24,25,known,new
+2026-06-25,2026-06-25,20,known,general+release
+2026-06-26,2026-06-26,20,known,general+release
