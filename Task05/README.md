@@ -27,7 +27,7 @@
 
 这也解释了第四章版本号的疑惑。读历史看业务日期和可知范围，修改时检查写入所依据的当前修订号。两者解决的问题不同。
 
-## 复现与待复盘问题
+## 复现与思考题
 
 在上游仓库根目录运行下面的命令。首次使用系统 Python 时缺少 httpx，改用 uv 的 Python 3.12 临时环境后运行成功。初始化需用新目录，后续只重复查询，按 CSV 前两列替换日期。
 
@@ -37,6 +37,6 @@ uv run --python 3.12 --with httpx python run.py init --data-dir results/review
 uv run --python 3.12 --with httpx python run.py query --data-dir results/review --effective-at 2026-06-20 --known-at 2026-06-20 --compare-order
 ```
 
-留给明天的一题：如果 19 日的补录直到 21 日才到，20 日回看 12 日、21 日回看 12 日，各该回答几分钟？试着先画出收到日期，再画生效日期。
+如果 19 日的补录直到 21 日才到，20 日回看 12 日、21 日回看 12 日，各该回答几分钟？试着先画出收到日期，再画生效日期。
 
 资料来自 Datawhale [第 5 章](https://github.com/datawhalechina/how-agentic/blob/aeb27571468fdc4826918eb8c91197feab0ddd7a/docs/zh/part02/chapter05.md)及[实验 5-2 指南与源码](https://github.com/datawhalechina/how-agentic/tree/aeb27571468fdc4826918eb8c91197feab0ddd7a/code/chapter05/5-2_temporal_memory)。
